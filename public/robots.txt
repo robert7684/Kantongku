@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Disallow: /dashboard
+Disallow: /cashflow
+Disallow: /goals
+Disallow: /simulasi
+Disallow: /chat
+Disallow: /api/
+
+Sitemap: /sitemap.xml
